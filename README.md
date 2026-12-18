@@ -1,8 +1,8 @@
 # Seven-Hub Explicit-Water OpenMM, GROMACS & `gmx_MMPBSA` Suite
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-1B365D.svg)](LICENSE)
-[![CI](https://github.com/arpannishu/ra-7hub-openmm-gromacs-mmpbsa/actions/workflows/ci.yml/badge.svg)](https://github.com/arpannishu/ra-7hub-openmm-gromacs-mmpbsa/actions/workflows/ci.yml)
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/arpannishu/ra-7hub-openmm-gromacs-mmpbsa/blob/main/notebooks/03_7Hub_100ns_OpenMM_GROMACS_MMPBSA_Colab_GPU.ipynb)
+[![CI](https://github.com/Arpan-Nishu/ra-7hub-openmm-gromacs-mmpbsa/actions/workflows/ci.yml/badge.svg)](https://github.com/Arpan-Nishu/ra-7hub-openmm-gromacs-mmpbsa/actions/workflows/ci.yml)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Arpan-Nishu/ra-7hub-openmm-gromacs-mmpbsa/blob/main/notebooks/03_7Hub_100ns_OpenMM_GROMACS_MMPBSA_Colab_GPU.ipynb)
 [![Zenodo DOI](https://img.shields.io/badge/Zenodo%20DOI-pending%20v1.0.0-475569.svg)](.zenodo.json)
 
 Reproducible molecular dynamics (MD) and Molecular Mechanics Poisson-Boltzmann Surface Area (`gmx_MMPBSA`) workflow targeting **seven Rheumatoid Arthritis (RA) protein hubs** across **Google Colab GPU**, **OpenMM**, **GROMACS**, and **SLURM high-performance computing (HPC) clusters** (`PARAM-Ishan`).
