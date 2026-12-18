@@ -1,0 +1,9 @@
+openmm>=8.0
+openmmforcefields
+openff-toolkit
+pdbfixer
+mdtraj
+rdkit
+numpy
+pandas
+matplotlib

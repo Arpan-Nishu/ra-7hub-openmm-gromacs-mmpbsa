@@ -1,0 +1,22 @@
+{
+  "title": "Seven-Hub Explicit-Water OpenMM, GROMACS & gmx_MMPBSA Suite for Rheumatoid Arthritis",
+  "upload_type": "software",
+  "description": "Automated chain-safe OpenMM (AMBER ff14SB + OpenFF 2.1.0 + TIP3P), GROMACS, gmx_MMPBSA, Google Colab GPU notebook, and SLURM HPC DAG across seven Rheumatoid Arthritis protein targets (2AZ5, 1ALU, 3EYG, 6NJS, 1SVC, 5KIR, 3V99).",
+  "creators": [
+    {
+      "name": "Nishu, Arpan",
+      "affiliation": "Department of Biosciences and Bioengineering, Indian Institute of Technology Guwahati, Guwahati 781039, Assam, India"
+    }
+  ],
+  "keywords": [
+    "molecular-dynamics",
+    "openmm",
+    "gromacs",
+    "mmpbsa",
+    "rheumatoid-arthritis",
+    "slurm",
+    "google-colab"
+  ],
+  "license": "MIT",
+  "access_right": "open"
+}
